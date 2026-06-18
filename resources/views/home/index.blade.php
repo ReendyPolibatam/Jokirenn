@@ -14,12 +14,12 @@
             <div class="max-w-3xl">
 
                 <span class="inline-flex bg-white/20 backdrop-blur px-4 py-2 rounded-full text-sm">
-                    🎮 Premium Gaming Service
+                    🎮 Jokirenn
                 </span>
 
                 <h1 class="mt-8 text-5xl md:text-7xl font-black leading-tight">
 
-                    Jasa Joki Premium
+                    Jokirenn Service
 
                     <span class="block text-yellow-300">
                         Genshin • HSR • ZZZ • Wuwa
